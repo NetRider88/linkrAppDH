@@ -38,7 +38,7 @@ SECRET_KEY = "set-DJANGO_SECRET_KEY-in-env"
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'johnmos.pythonanywhere.com']
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'johnmos.pythonanywhere.com', 'linkrappdh.onrender.com']
 
 DEFAULT_DOMAIN = 'JOhnMos.pythonanywhere.com'
 
